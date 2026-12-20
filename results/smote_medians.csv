@@ -1,0 +1,15 @@
+generator,seed,duration_months_Median,credit_amount_Median,age_years_Median
+sas,1,23,2752,31
+sas,2,23,2329,31
+sas,3,22,2706.5,33
+sas,4,23,2652,32
+sas,5,22,2411,32
+sas,6,20,2615,32
+sas,7,23,3136.5,31
+sas,8,23,2361.5,31
+sas,9,23,2763,33
+sas,10,23,2708,30
+dm,1,22,2966,30
+dm,2,22,3101,29
+dm,3,24,2795,30
+real,0,24,2691.5,30.5

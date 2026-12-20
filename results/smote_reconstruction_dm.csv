@@ -1,0 +1,4 @@
+file,real_defaulters,synthetic,ratio,whole_numbers,exact_copies,real_defaulters_copied,lines_raw,reconstructed_raw,true_pos_raw,precision_raw,recall_raw,lines_std,reconstructed_std,true_pos_std,precision_std,recall_std
+dm_smote_seed1,210,281,1.34,True,1,1,0,0,0,0.0,0.0,0,0,0,0.0,0.0
+dm_smote_x5_seed1,210,1050,5.0,True,0,0,13,0,0,0.0,0.0,27,0,0,0.0,0.0
+dm_smote_x20_seed1,210,4200,20.0,True,7,7,256,0,0,0.0,0.0,357,0,0,0.0,0.0

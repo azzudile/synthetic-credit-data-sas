@@ -1,0 +1,21 @@
+check,item,value,note
+1 copy,synthetic records equal to a training record,1,all 21 columns
+1 copy,share of synthetic amounts found among training amounts,0.15,
+1 copy,training records occurring more than once,0,
+1 copy,test records equal to a training record,0,
+1 copy,amount of the copied record,2923,
+2 column order,columns compared,18,
+2 column order,columns identical value by value,12,checking_account credit_history purpose savings_account employment_since installment_rate_pct personal_status_sex residence_since property existing_credits job foreign_worker
+3 total MI,"full data, rank 1",credit_amount,1.201
+3 total MI,"full data, rank 2",purpose,1.0007
+3 total MI,"full data, rank 3",age_years,0.9838
+3 total MI,"no numerical variables, rank 1",purpose,0.6568
+3 total MI,"no numerical variables, rank 2",property,0.5902
+3 total MI,"no numerical variables, rank 3",credit_history,0.5488
+3 total MI,"all text, rank 1",credit_amount,1.201
+3 total MI,"all text, rank 2",purpose,1.0007
+3 total MI,"all text, rank 3",age_years,0.9838
+4 test D,real: variables dependent on property,10,purpose employment_since personal_status_sex other_debtors residence_since housing job telephone foreign_worker credit_risk
+4 test D,real: pairs dependent given property,29,of 136
+4 test D,synthetic: variables dependent on property,3,purpose other_debtors housing
+4 test D,synthetic: pairs dependent given property,1,of 136

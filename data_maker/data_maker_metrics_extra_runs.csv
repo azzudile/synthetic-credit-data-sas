@@ -1,0 +1,13 @@
+file,histogram_similarity,mi_similarity,density_disclosure,presence_disclosure,note
+dm_diag_mst_eps10000_seed2.csv,99.4,69,100,100,
+dm_diag_mst_eps10000_seed3.csv,99.3,68,100,100,
+dm_diag_mst_agelast_seed1.csv,99.4,70,99.8,100,
+dm_diag_mst_nonumeric_proplast_seed1.csv,99.9,68,99.1,100,
+dm_diag_mst_six_seed1.csv,99.9,61,73,100,
+dm_diag_mst_alltext_seed1.csv,99.8,67,100,100,
+dm_pe_eps1_run1.csv,69,61,100,100,
+dm_pe_eps10_run1.csv,88,54,100,100,
+dm_pe_eps20_run1.csv,88,59,100,100,
+dm_smote_seed1.csv,89,71,73,100,metrics of the first generation (210 rows); the file is the second generation (281 rows) of the same trained model,
+dm_smote_seed2.csv,90,71,62,100,
+dm_smote_seed3.csv,88,72,69,100,

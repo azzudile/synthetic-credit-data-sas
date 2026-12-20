@@ -1,0 +1,8 @@
+file,records,share_bad,exact_copies,DCR_share,MIA_AUC
+dm_diag_privbayes_eps10000_seed1.csv,700,0.342857,1,0.6685714286,0.7621555556
+dpmm_privbayes_eps100_deg3_seed1.csv,700,0.287143,0,0.5385714286,0.5424111111
+dpmm_privbayes_eps100_deg4_seed1.csv,700,0.285714,0,0.5857142857,0.5815666667
+dpmm_privbayes_eps1000_deg3_seed1.csv,700,0.307143,0,0.55,0.5422333333
+dpmm_privbayes_eps10000_deg3_seed1.csv,700,0.297143,0,0.5342857143,0.5469333333
+dpmm_privbayes_eps1000_deg4_seed1.csv,700,0.298571,0,0.5871428571,0.6109444444
+dpmm_privbayes_eps10000_deg4_seed1.csv,700,0.308571,0,0.5971428571,0.5688333333

@@ -1,0 +1,6 @@
+file,records,nmi_property_housing
+real training data,700,0.2154
+dm_diag_mst_eps10000_seed1.csv,700,0.0019
+dm_diag_mst_eps10000_seed2.csv,700,0.0046
+dm_diag_mst_eps10000_seed3.csv,700,0.0051
+dm_diag_privbayes_eps10000_seed1.csv,700,0.1827

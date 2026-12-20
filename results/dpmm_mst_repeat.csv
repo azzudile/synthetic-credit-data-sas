@@ -1,0 +1,14 @@
+file,median_amount,v_property_housing,v_checking_default,mean_v_top10,seconds
+real,2290.0,0.557,0.339,0.347,
+dpmm_mst_eps10000_default_seed1 rep1,2331.0,0.557,0.339,0.235,
+dpmm_mst_eps10000_default_seed1 rep2,2284.0,0.557,0.338,0.253,188.0
+dpmm_mst_eps10000_default_seed1 rep3,2322.5,0.558,0.341,0.227,188.0
+dpmm_mst_eps10000_uniform100_seed1 rep1,2313.0,0.558,0.34,0.25,
+dpmm_mst_eps10000_uniform100_seed1 rep2,2306.0,0.556,0.338,0.25,214.0
+dpmm_mst_eps10000_uniform100_seed1 rep3,2354.0,0.557,0.342,0.258,214.0
+dpmm_mst_eps1_default_seed1 rep1,2306.0,0.0,0.513,0.227,
+dpmm_mst_eps1_default_seed1 rep2,9260.5,0.513,0.249,0.193,188.0
+dpmm_mst_eps1_default_seed1 rep3,2514.0,0.46,0.0,0.196,188.0
+dpmm_mst_eps1_uniform100_seed1 rep1,4916.5,0.15,0.229,0.19,
+dpmm_mst_eps1_uniform100_seed1 rep2,5227.5,0.238,0.143,0.203,201.0
+dpmm_mst_eps1_uniform100_seed1 rep3,5344.0,0.135,0.0,0.193,207.0

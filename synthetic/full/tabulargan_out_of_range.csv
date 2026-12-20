@@ -1,0 +1,6 @@
+file,records,rows_out_of_range,duration_out,amount_out,age_out
+tabulargan_e300_ae150_default_seed1,700,189,58,107,40
+tabulargan_e300_ae150_default_seed2,700,222,116,53,81
+tabulargan_e300_ae150_default_seed3,700,267,130,38,158
+tabulargan_e300_default_seed1,700,213,58,41,135
+tabulargan_e300_orig_seed1,700,286,46,110,156

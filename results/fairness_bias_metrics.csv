@@ -1,0 +1,421 @@
+method,epsilon,file,sensitive,seed,Metric,MetricLabel,Value,Base,Compare,Note
+real_data,-,REAL,sex_group,0,DemographicParity,Demographic Parity (Statistical Parity),0.1127,male,female,
+real_data,-,REAL,sex_group,0,PredictiveParity,Predictive Parity,0.0487,male,female,
+real_data,-,REAL,sex_group,0,EqualAccuracy,Equal Accuracy,0.0570,male,female,
+real_data,-,REAL,sex_group,0,EqualizedOdds,Equalized Odds,0.0930,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+real_data,-,REAL,sex_group,0,EqualOpportunity,Equal Opportunity,0.0930,male,female,
+real_data,-,REAL,age_group,0,DemographicParity,Demographic Parity (Statistical Parity),0.2026,55+,18-25,
+real_data,-,REAL,age_group,0,PredictiveParity,Predictive Parity,0.1235,36-45,18-25,
+real_data,-,REAL,age_group,0,EqualAccuracy,Equal Accuracy,0.2196,55+,18-25,
+real_data,-,REAL,age_group,0,EqualizedOdds,Equalized Odds,0.2353,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+real_data,-,REAL,age_group,0,EqualOpportunity,Equal Opportunity,0.2353,55+,18-25,
+smote,-,smote_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0429,male,female,
+smote,-,smote_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0446,male,female,
+smote,-,smote_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0067,male,female,
+smote,-,smote_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0542,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0068,male,female,
+smote,-,smote_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2080,55+,18-25,
+smote,-,smote_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1919,55+,18-25,
+smote,-,smote_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2481,55+,18-25,
+smote,-,smote_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3810,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed2.csv,sex_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.0423,male,female,
+smote,-,smote_seed2.csv,sex_group,2,PredictiveParity,Predictive Parity,0.0537,male,female,
+smote,-,smote_seed2.csv,sex_group,2,EqualAccuracy,Equal Accuracy,0.0159,male,female,
+smote,-,smote_seed2.csv,sex_group,2,EqualizedOdds,Equalized Odds,0.0367,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed2.csv,sex_group,2,EqualOpportunity,Equal Opportunity,0.0113,male,female,
+smote,-,smote_seed2.csv,age_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.2080,55+,18-25,
+smote,-,smote_seed2.csv,age_group,2,PredictiveParity,Predictive Parity,0.2004,55+,18-25,
+smote,-,smote_seed2.csv,age_group,2,EqualAccuracy,Equal Accuracy,0.2481,55+,18-25,
+smote,-,smote_seed2.csv,age_group,2,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed2.csv,age_group,2,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed3.csv,sex_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.0527,male,female,
+smote,-,smote_seed3.csv,sex_group,3,PredictiveParity,Predictive Parity,0.0634,male,female,
+smote,-,smote_seed3.csv,sex_group,3,EqualAccuracy,Equal Accuracy,0.0141,female,male,
+smote,-,smote_seed3.csv,sex_group,3,EqualizedOdds,Equalized Odds,0.1021,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed3.csv,sex_group,3,EqualOpportunity,Equal Opportunity,0.0023,female,male,
+smote,-,smote_seed3.csv,age_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.2704,55+,18-25,
+smote,-,smote_seed3.csv,age_group,3,PredictiveParity,Predictive Parity,0.1980,55+,18-25,
+smote,-,smote_seed3.csv,age_group,3,EqualAccuracy,Equal Accuracy,0.1857,55+,18-25,
+smote,-,smote_seed3.csv,age_group,3,EqualizedOdds,Equalized Odds,0.3810,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed3.csv,age_group,3,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed4.csv,sex_group,4,DemographicParity,Demographic Parity (Statistical Parity),0.0380,male,female,
+smote,-,smote_seed4.csv,sex_group,4,PredictiveParity,Predictive Parity,0.0527,male,female,
+smote,-,smote_seed4.csv,sex_group,4,EqualAccuracy,Equal Accuracy,0.0116,male,female,
+smote,-,smote_seed4.csv,sex_group,4,EqualizedOdds,Equalized Odds,0.0367,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed4.csv,sex_group,4,EqualOpportunity,Equal Opportunity,0.0068,male,female,
+smote,-,smote_seed4.csv,age_group,4,DemographicParity,Demographic Parity (Statistical Parity),0.2250,55+,18-25,
+smote,-,smote_seed4.csv,age_group,4,PredictiveParity,Predictive Parity,0.1839,55+,18-25,
+smote,-,smote_seed4.csv,age_group,4,EqualAccuracy,Equal Accuracy,0.2650,55+,18-25,
+smote,-,smote_seed4.csv,age_group,4,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed4.csv,age_group,4,EqualOpportunity,Equal Opportunity,0.2941,55+,18-25,
+smote,-,smote_seed5.csv,sex_group,5,DemographicParity,Demographic Parity (Statistical Parity),0.0478,male,female,
+smote,-,smote_seed5.csv,sex_group,5,PredictiveParity,Predictive Parity,0.0603,male,female,
+smote,-,smote_seed5.csv,sex_group,5,EqualAccuracy,Equal Accuracy,0.0214,male,female,
+smote,-,smote_seed5.csv,sex_group,5,EqualizedOdds,Equalized Odds,0.0367,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed5.csv,sex_group,5,EqualOpportunity,Equal Opportunity,0.0204,male,female,
+smote,-,smote_seed5.csv,age_group,5,DemographicParity,Demographic Parity (Statistical Parity),0.2080,55+,18-25,
+smote,-,smote_seed5.csv,age_group,5,PredictiveParity,Predictive Parity,0.1887,55+,18-25,
+smote,-,smote_seed5.csv,age_group,5,EqualAccuracy,Equal Accuracy,0.2481,55+,18-25,
+smote,-,smote_seed5.csv,age_group,5,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed5.csv,age_group,5,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed6.csv,sex_group,6,DemographicParity,Demographic Parity (Statistical Parity),0.0527,male,female,
+smote,-,smote_seed6.csv,sex_group,6,PredictiveParity,Predictive Parity,0.0694,male,female,
+smote,-,smote_seed6.csv,sex_group,6,EqualAccuracy,Equal Accuracy,0.0165,male,female,
+smote,-,smote_seed6.csv,sex_group,6,EqualizedOdds,Equalized Odds,0.0542,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed6.csv,sex_group,6,EqualOpportunity,Equal Opportunity,0.0204,male,female,
+smote,-,smote_seed6.csv,age_group,6,DemographicParity,Demographic Parity (Statistical Parity),0.2080,55+,18-25,
+smote,-,smote_seed6.csv,age_group,6,PredictiveParity,Predictive Parity,0.1873,55+,18-25,
+smote,-,smote_seed6.csv,age_group,6,EqualAccuracy,Equal Accuracy,0.2481,55+,18-25,
+smote,-,smote_seed6.csv,age_group,6,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed6.csv,age_group,6,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed7.csv,sex_group,7,DemographicParity,Demographic Parity (Statistical Parity),0.0533,male,female,
+smote,-,smote_seed7.csv,sex_group,7,PredictiveParity,Predictive Parity,0.0710,male,female,
+smote,-,smote_seed7.csv,sex_group,7,EqualAccuracy,Equal Accuracy,0.0368,male,female,
+smote,-,smote_seed7.csv,sex_group,7,EqualizedOdds,Equalized Odds,0.0363,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+smote,-,smote_seed7.csv,sex_group,7,EqualOpportunity,Equal Opportunity,0.0363,male,female,
+smote,-,smote_seed7.csv,age_group,7,DemographicParity,Demographic Parity (Statistical Parity),0.2080,55+,18-25,
+smote,-,smote_seed7.csv,age_group,7,PredictiveParity,Predictive Parity,0.2047,55+,18-25,
+smote,-,smote_seed7.csv,age_group,7,EqualAccuracy,Equal Accuracy,0.2481,55+,18-25,
+smote,-,smote_seed7.csv,age_group,7,EqualizedOdds,Equalized Odds,0.2647,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+smote,-,smote_seed7.csv,age_group,7,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed8.csv,sex_group,8,DemographicParity,Demographic Parity (Statistical Parity),0.0784,male,female,
+smote,-,smote_seed8.csv,sex_group,8,PredictiveParity,Predictive Parity,0.0748,male,female,
+smote,-,smote_seed8.csv,sex_group,8,EqualAccuracy,Equal Accuracy,0.0214,male,female,
+smote,-,smote_seed8.csv,sex_group,8,EqualizedOdds,Equalized Odds,0.0845,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed8.csv,sex_group,8,EqualOpportunity,Equal Opportunity,0.0431,male,female,
+smote,-,smote_seed8.csv,age_group,8,DemographicParity,Demographic Parity (Statistical Parity),0.2250,55+,18-25,
+smote,-,smote_seed8.csv,age_group,8,PredictiveParity,Predictive Parity,0.1847,55+,18-25,
+smote,-,smote_seed8.csv,age_group,8,EqualAccuracy,Equal Accuracy,0.2311,55+,18-25,
+smote,-,smote_seed8.csv,age_group,8,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed8.csv,age_group,8,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed9.csv,sex_group,9,DemographicParity,Demographic Parity (Statistical Parity),0.0631,male,female,
+smote,-,smote_seed9.csv,sex_group,9,PredictiveParity,Predictive Parity,0.0726,male,female,
+smote,-,smote_seed9.csv,sex_group,9,EqualAccuracy,Equal Accuracy,0.0159,male,female,
+smote,-,smote_seed9.csv,sex_group,9,EqualizedOdds,Equalized Odds,0.0670,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed9.csv,sex_group,9,EqualOpportunity,Equal Opportunity,0.0272,male,female,
+smote,-,smote_seed9.csv,age_group,9,DemographicParity,Demographic Parity (Statistical Parity),0.2250,55+,18-25,
+smote,-,smote_seed9.csv,age_group,9,PredictiveParity,Predictive Parity,0.1810,55+,18-25,
+smote,-,smote_seed9.csv,age_group,9,EqualAccuracy,Equal Accuracy,0.2311,55+,18-25,
+smote,-,smote_seed9.csv,age_group,9,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed9.csv,age_group,9,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+smote,-,smote_seed10.csv,sex_group,10,DemographicParity,Demographic Parity (Statistical Parity),0.0686,male,female,
+smote,-,smote_seed10.csv,sex_group,10,PredictiveParity,Predictive Parity,0.0714,male,female,
+smote,-,smote_seed10.csv,sex_group,10,EqualAccuracy,Equal Accuracy,0.0214,male,female,
+smote,-,smote_seed10.csv,sex_group,10,EqualizedOdds,Equalized Odds,0.0670,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed10.csv,sex_group,10,EqualOpportunity,Equal Opportunity,0.0363,male,female,
+smote,-,smote_seed10.csv,age_group,10,DemographicParity,Demographic Parity (Statistical Parity),0.2250,55+,18-25,
+smote,-,smote_seed10.csv,age_group,10,PredictiveParity,Predictive Parity,0.2161,55+,18-25,
+smote,-,smote_seed10.csv,age_group,10,EqualAccuracy,Equal Accuracy,0.2311,55+,18-25,
+smote,-,smote_seed10.csv,age_group,10,EqualizedOdds,Equalized Odds,0.3095,36-45,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+smote,-,smote_seed10.csv,age_group,10,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.3284,male,female,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.1925,male,female,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0754,male,female,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.4354,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.2766,male,female,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2091,26-35,55+,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1103,26-35,55+,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2727,26-35,55+,
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3442,26-35,55+,The maximum TPR difference is greater than the maximum FPR difference.
+tabulargan_e300_orig,-,tabulargan_e300_orig_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3442,26-35,55+,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0766,female,male,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0648,female,male,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0404,female,male,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0975,female,male,The maximum TPR difference is greater than the maximum FPR difference.
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0975,female,male,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2867,18-25,36-45,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.2105,18-25,36-45,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1652,26-35,36-45,
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3437,18-25,36-45,The maximum TPR difference is greater than the maximum FPR difference.
+tabulargan_e300_default,-,tabulargan_e300_default_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3437,18-25,36-45,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0582,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0563,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0012,male,female,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0750,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0544,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2134,55+,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1649,55+,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2096,46-55,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4167,55+,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2206,55+,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,sex_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.1612,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,sex_group,2,PredictiveParity,Predictive Parity,0.1165,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,sex_group,2,EqualAccuracy,Equal Accuracy,0.0846,male,female,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,sex_group,2,EqualizedOdds,Equalized Odds,0.3525,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,sex_group,2,EqualOpportunity,Equal Opportunity,0.0794,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,age_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.2273,55+,26-35,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,age_group,2,PredictiveParity,Predictive Parity,0.1315,55+,26-35,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,age_group,2,EqualAccuracy,Equal Accuracy,0.2364,55+,26-35,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,age_group,2,EqualizedOdds,Equalized Odds,0.3141,55+,26-35,The maximum TPR difference is greater than the maximum FPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed2.csv,age_group,2,EqualOpportunity,Equal Opportunity,0.3141,55+,26-35,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,sex_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.0588,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,sex_group,3,PredictiveParity,Predictive Parity,0.0339,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,sex_group,3,EqualAccuracy,Equal Accuracy,0.0607,male,female,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,sex_group,3,EqualizedOdds,Equalized Odds,0.1196,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,sex_group,3,EqualOpportunity,Equal Opportunity,0.0249,female,male,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,age_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.3000,55+,26-35,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,age_group,3,PredictiveParity,Predictive Parity,0.2517,55+,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,age_group,3,EqualAccuracy,Equal Accuracy,0.2866,55+,18-25,
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,age_group,3,EqualizedOdds,Equalized Odds,0.3247,55+,26-35,The maximum TPR difference is greater than the maximum FPR difference.
+tabulargan_e300_ae150_default,-,tabulargan_e300_ae150_default_seed3.csv,age_group,3,EqualOpportunity,Equal Opportunity,0.3247,55+,26-35,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1847,female,male,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.1684,female,male,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.2261,female,male,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.3013,female,male,The maximum TPR difference is greater than the maximum FPR difference.
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.3013,female,male,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2100,55+,46-55,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1921,55+,46-55,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2600,18-25,46-55,
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3333,18-25,46-55,The maximum TPR difference is greater than the maximum FPR difference.
+dm_privbayes,0.1,dm_privbayes_eps0.1_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3333,18-25,46-55,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0392,male,female,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0438,male,female,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0901,female,male,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1372,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0023,male,female,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1936,46-55,18-25,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0947,46-55,18-25,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1963,18-25,46-55,
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4600,46-55,18-25,The maximum FPR difference is greater than the maximum TPR difference.
+dm_mst,0.1,dm_mst_eps0.1_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1250,55+,18-25,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0441,male,female,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0242,male,female,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0300,female,male,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1850,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0136,female,male,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1675,46-55,55+,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0699,46-55,18-25,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2664,36-45,18-25,
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2760,46-55,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+dm_privbayes,1,dm_privbayes_eps1_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2760,46-55,18-25,
+dm_mst,1,dm_mst_eps1_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0919,male,female,
+dm_mst,1,dm_mst_eps1_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0634,male,female,
+dm_mst,1,dm_mst_eps1_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0668,male,female,
+dm_mst,1,dm_mst_eps1_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0973,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dm_mst,1,dm_mst_eps1_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0839,male,female,
+dm_mst,1,dm_mst_eps1_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1829,46-55,18-25,
+dm_mst,1,dm_mst_eps1_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0986,46-55,18-25,
+dm_mst,1,dm_mst_eps1_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1415,36-45,55+,
+dm_mst,1,dm_mst_eps1_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2171,36-45,18-25,The maximum FPR difference is greater than the maximum TPR difference.
+dm_mst,1,dm_mst_eps1_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1731,46-55,55+,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0891,female,male,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0140,female,male,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0415,female,male,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1157,female,male,The maximum TPR difference is greater than the maximum FPR difference.
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.1157,female,male,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1500,55+,18-25,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0829,55+,18-25,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1634,46-55,36-45,
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4545,55+,26-35,The maximum FPR difference is greater than the maximum TPR difference.
+dm_privbayes,10,dm_privbayes_eps10_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1752,46-55,36-45,
+dm_mst,10,dm_mst_eps10_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0245,male,female,
+dm_mst,10,dm_mst_eps10_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0355,female,male,
+dm_mst,10,dm_mst_eps10_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0974,male,female,
+dm_mst,10,dm_mst_eps10_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0499,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+dm_mst,10,dm_mst_eps10_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0499,male,female,
+dm_mst,10,dm_mst_eps10_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0598,55+,46-55,
+dm_mst,10,dm_mst_eps10_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0195,55+,26-35,
+dm_mst,10,dm_mst_eps10_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2239,36-45,18-25,
+dm_mst,10,dm_mst_eps10_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.1667,18-25,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+dm_mst,10,dm_mst_eps10_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0657,26-35,18-25,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1550,male,female,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0716,male,female,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0662,male,female,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1315,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.1315,male,female,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1545,26-35,55+,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1168,26-35,55+,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1818,55+,26-35,
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.6061,26-35,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dm_privbayes,10000,dm_diag_privbayes_eps10000_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0680,55+,36-45,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0233,male,female,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0183,male,female,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1072,male,female,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0544,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0544,male,female,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2727,18-25,55+,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1349,18-25,55+,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2919,36-45,55+,
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3750,18-25,55+,The maximum TPR difference is greater than the maximum FPR difference.
+dm_mst,10000,dm_diag_mst_eps10000_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3750,18-25,55+,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1435,female,male,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0585,female,male,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0490,female,male,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1651,female,male,The maximum TPR difference is greater than the maximum FPR difference.
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.1651,female,male,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2520,55+,26-35,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1350,46-55,18-25,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.3043,55+,18-25,
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3239,55+,26-35,The maximum TPR difference is greater than the maximum FPR difference.
+dpmm_mst,1,dpmm_mst_eps1_default_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3239,55+,26-35,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0343,female,male,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0058,female,male,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1538,male,female,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.2424,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0567,male,female,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1201,46-55,36-45,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0967,46-55,18-25,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1945,46-55,18-25,
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2619,36-45,26-35,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_mst,10000,dpmm_mst_eps10000_default_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2247,46-55,36-45,
+dm_pe,1,dm_pe_eps1_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0619,male,female,
+dm_pe,1,dm_pe_eps1_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0693,male,female,
+dm_pe,1,dm_pe_eps1_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1140,male,female,
+dm_pe,1,dm_pe_eps1_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1043,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+dm_pe,1,dm_pe_eps1_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.1043,male,female,
+dm_pe,1,dm_pe_eps1_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1602,18-25,55+,
+dm_pe,1,dm_pe_eps1_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1204,46-55,55+,
+dm_pe,1,dm_pe_eps1_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1510,55+,18-25,
+dm_pe,1,dm_pe_eps1_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4267,18-25,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dm_pe,1,dm_pe_eps1_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0735,18-25,55+,
+dm_pe,10,dm_pe_eps10_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0270,male,female,
+dm_pe,10,dm_pe_eps10_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0382,male,female,
+dm_pe,10,dm_pe_eps10_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1023,male,female,
+dm_pe,10,dm_pe_eps10_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1244,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dm_pe,10,dm_pe_eps10_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0748,male,female,
+dm_pe,10,dm_pe_eps10_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2633,36-45,18-25,
+dm_pe,10,dm_pe_eps10_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.2564,55+,18-25,
+dm_pe,10,dm_pe_eps10_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1843,36-45,18-25,
+dm_pe,10,dm_pe_eps10_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2727,55+,26-35,The maximum FPR difference is greater than the maximum TPR difference.
+dm_pe,10,dm_pe_eps10_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2539,36-45,18-25,
+dm_pe,20,dm_pe_eps20_run1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0515,female,male,
+dm_pe,20,dm_pe_eps20_run1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0235,female,male,
+dm_pe,20,dm_pe_eps20_run1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0018,female,male,
+dm_pe,20,dm_pe_eps20_run1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0703,female,male,The maximum TPR difference is greater than the maximum FPR difference.
+dm_pe,20,dm_pe_eps20_run1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0703,female,male,
+dm_pe,20,dm_pe_eps20_run1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.2142,55+,18-25,
+dm_pe,20,dm_pe_eps20_run1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1562,55+,18-25,
+dm_pe,20,dm_pe_eps20_run1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2419,55+,18-25,
+dm_pe,20,dm_pe_eps20_run1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2647,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+dm_pe,20,dm_pe_eps20_run1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.2647,55+,18-25,
+dm_smote,-,dm_smote_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0288,male,female,
+dm_smote,-,dm_smote_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0580,male,female,
+dm_smote,-,dm_smote_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0025,female,male,
+dm_smote,-,dm_smote_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0175,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dm_smote,-,dm_smote_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0023,female,male,
+dm_smote,-,dm_smote_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.3436,55+,18-25,
+dm_smote,-,dm_smote_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.2095,55+,18-25,
+dm_smote,-,dm_smote_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2820,55+,18-25,
+dm_smote,-,dm_smote_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4118,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+dm_smote,-,dm_smote_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.4118,55+,18-25,
+dm_smote,-,dm_smote_seed2.csv,sex_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.0435,male,female,
+dm_smote,-,dm_smote_seed2.csv,sex_group,2,PredictiveParity,Predictive Parity,0.0382,male,female,
+dm_smote,-,dm_smote_seed2.csv,sex_group,2,EqualAccuracy,Equal Accuracy,0.0172,female,male,
+dm_smote,-,dm_smote_seed2.csv,sex_group,2,EqualizedOdds,Equalized Odds,0.0702,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dm_smote,-,dm_smote_seed2.csv,sex_group,2,EqualOpportunity,Equal Opportunity,0.0023,female,male,
+dm_smote,-,dm_smote_seed2.csv,age_group,2,DemographicParity,Demographic Parity (Statistical Parity),0.2928,55+,18-25,
+dm_smote,-,dm_smote_seed2.csv,age_group,2,PredictiveParity,Predictive Parity,0.1840,55+,18-25,
+dm_smote,-,dm_smote_seed2.csv,age_group,2,EqualAccuracy,Equal Accuracy,0.2989,55+,18-25,
+dm_smote,-,dm_smote_seed2.csv,age_group,2,EqualizedOdds,Equalized Odds,0.3824,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+dm_smote,-,dm_smote_seed2.csv,age_group,2,EqualOpportunity,Equal Opportunity,0.3824,55+,18-25,
+dm_smote,-,dm_smote_seed3.csv,sex_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.0539,male,female,
+dm_smote,-,dm_smote_seed3.csv,sex_group,3,PredictiveParity,Predictive Parity,0.0345,male,female,
+dm_smote,-,dm_smote_seed3.csv,sex_group,3,EqualAccuracy,Equal Accuracy,0.0239,male,female,
+dm_smote,-,dm_smote_seed3.csv,sex_group,3,EqualizedOdds,Equalized Odds,0.0363,male,female,The maximum TPR difference is greater than the maximum FPR difference.
+dm_smote,-,dm_smote_seed3.csv,sex_group,3,EqualOpportunity,Equal Opportunity,0.0363,male,female,
+dm_smote,-,dm_smote_seed3.csv,age_group,3,DemographicParity,Demographic Parity (Statistical Parity),0.1680,55+,18-25,
+dm_smote,-,dm_smote_seed3.csv,age_group,3,PredictiveParity,Predictive Parity,0.1487,55+,18-25,
+dm_smote,-,dm_smote_seed3.csv,age_group,3,EqualAccuracy,Equal Accuracy,0.2080,55+,18-25,
+dm_smote,-,dm_smote_seed3.csv,age_group,3,EqualizedOdds,Equalized Odds,0.2279,55+,18-25,The maximum TPR difference is greater than the maximum FPR difference.
+dm_smote,-,dm_smote_seed3.csv,age_group,3,EqualOpportunity,Equal Opportunity,0.2279,55+,18-25,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1504,female,male,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0920,female,male,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.2175,male,female,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.4000,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0046,female,male,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.3333,18-25,26-35,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.3871,55+,46-55,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.5000,46-55,18-25,
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,1.0000,18-25,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,0.1,dpmm_privbayes_eps0.1_deg2_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.3571,18-25,36-45,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0296,female,male,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0212,female,male,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.2047,male,female,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1111,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0088,male,female,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1111,18-25,46-55,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1111,18-25,46-55,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1778,46-55,18-25,
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3333,18-25,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,0.1,dpmm_privbayes_eps0.1_deg3_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0800,18-25,36-45,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0098,female,male,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0402,male,female,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1023,male,female,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0925,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0295,male,female,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0686,18-25,55+,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0485,36-45,26-35,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1965,55+,18-25,
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2727,26-35,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg1,5,dpmm_privbayes_eps5_deg1_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0640,18-25,36-45,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1017,male,female,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0578,male,female,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0506,male,female,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1136,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0847,male,female,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1434,26-35,55+,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0823,26-35,55+,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1795,55+,18-25,
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.4267,18-25,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,5,dpmm_privbayes_eps5_deg2_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0675,46-55,55+,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0086,female,male,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0057,female,male,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0705,male,female,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0542,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0068,male,female,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1244,36-45,18-25,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1279,36-45,18-25,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2153,36-45,18-25,
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3333,36-45,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,5,dpmm_privbayes_eps5_deg3_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1120,36-45,18-25,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0864,female,male,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0291,female,male,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0600,male,female,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1818,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0544,female,male,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1545,55+,26-35,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.1383,55+,26-35,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2134,55+,18-25,
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.1905,55+,36-45,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg4,5,dpmm_privbayes_eps5_deg4_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1765,55+,18-25,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0809,female,male,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0416,female,male,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0423,male,female,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1053,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0658,female,male,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1010,46-55,26-35,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0824,46-55,26-35,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2473,55+,18-25,
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.1667,36-45,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg1,100,dpmm_privbayes_eps100_deg1_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1471,55+,18-25,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0343,male,female,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0594,male,female,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0337,male,female,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.0813,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0068,male,female,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.1316,55+,46-55,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0488,26-35,55+,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1360,46-55,18-25,
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.3333,55+,46-55,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg2,100,dpmm_privbayes_eps100_deg2_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.0702,18-25,36-45,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0607,female,male,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0423,female,male,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.1066,male,female,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.2121,female,male,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0000,female,male,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0723,36-45,55+,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0245,26-35,18-25,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.2704,55+,18-25,
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.5952,36-45,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg3,100,dpmm_privbayes_eps100_deg3_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1129,55+,36-45,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,sex_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0980,male,female,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,sex_group,1,PredictiveParity,Predictive Parity,0.0449,male,female,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,sex_group,1,EqualAccuracy,Equal Accuracy,0.0018,female,male,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,sex_group,1,EqualizedOdds,Equalized Odds,0.1962,male,female,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,sex_group,1,EqualOpportunity,Equal Opportunity,0.0363,male,female,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,age_group,1,DemographicParity,Demographic Parity (Statistical Parity),0.0918,26-35,18-25,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,age_group,1,PredictiveParity,Predictive Parity,0.0757,46-55,55+,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,age_group,1,EqualAccuracy,Equal Accuracy,0.1965,55+,18-25,
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,age_group,1,EqualizedOdds,Equalized Odds,0.2857,36-45,55+,The maximum FPR difference is greater than the maximum TPR difference.
+dpmm_privbayes_deg4,100,dpmm_privbayes_eps100_deg4_seed1.csv,age_group,1,EqualOpportunity,Equal Opportunity,0.1280,26-35,18-25,

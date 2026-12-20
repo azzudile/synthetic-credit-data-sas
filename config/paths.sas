@@ -1,17 +1,25 @@
 /*--------------------------------------------------------------------------
   paths.sas
   The only file to edit before running the programs.
-  Set ROOT to the folder that holds a copy of this repository on the
-  SAS Data and AI Studio file system. Every program in programs/ reads
-  this file with %include, so no other path needs changing.
+
+  1. Set ROOT to the folder that holds a copy of this repository on the
+     SAS Data and AI Studio file system.
+  2. Set CASPATH to the folder of your CASUSER caslib. The CAS actions of
+     SMOTE and TABULARGAN write their raw output there, and two programs
+     read it back from that folder.
+  3. Run this file once at the start of every SAS session, then run the
+     programs. They take all their paths from the macro variables below.
+
+  Batch jobs (programs/2_tabulargan/jobs) run in a session of their own, so
+  each job includes this file itself: edit the path in its first %include.
 --------------------------------------------------------------------------*/
 
 %let root    = /path/to/synthetic-credit-data-sas;   /* edit this line */
+%let caspath = /path/to/your/casuser;                /* edit this line */
 
-%let inpath  = &root/data;                       /* german_credit_train.csv, german_credit_test.csv */
-%let varpath = &root/data/variants;              /* training files used in the MST diagnostic runs   */
-%let ldreal  = &root/data/low_default;           /* reduced training sets (ld_pXX_rY_real.csv)       */
-%let synpath = &root/synthetic/full;             /* synthetic files from the full training set       */
-%let ldpath  = &root/synthetic/low_default;      /* synthetic files from the reduced sets            */
-%let diagpath= &root/synthetic/diagnostics;      /* Data Maker diagnostic and control runs           */
-%let outpath = &root/results;                    /* CSV results written by the evaluation programs   */
+%global inpath synpath ldpath outpath pylib;
+%let inpath  = &root/data;                   /* real training and test files, variants, wine data   */
+%let synpath = &root/synthetic/full;         /* synthetic files from the full training set          */
+%let ldpath  = &root/synthetic/low_default;  /* reduced training sets and their synthetic files     */
+%let outpath = &root/results;                /* CSV results written by the evaluation programs      */
+%let pylib   = &root/pylib;                  /* Python packages installed by dpmm_step0.sas (not in git) */
