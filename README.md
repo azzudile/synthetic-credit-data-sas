@@ -87,6 +87,13 @@ The scripts in `figures/scripts` are run from the root of the repository with Py
 - `results/wine_privbayes_check.csv` is the run used in Section 4.5.5 (degrees 1 to 3). `results/wine_privbayes_check_with_degree4.csv` comes from an earlier run of the same program, with the same seed, that also trained degree 4; it finished after the other and is kept because Section 4.5.5 quotes it.
 - `results/low_default_results_firth.csv` (from `ld_firth_check.sas`) is superseded by the outputs of `ld_bootstrap_check.sas`, which repeats the same fits with up to 500 iterations.
 
-## Licence
+## Copyright and third-party material
 
-To be decided before the repository is made public. The patched copy of dpmm in `programs/3_dpmm/dpmm_patched.zip` keeps its own Apache License 2.0.
+© 2026 Azzurra Di Lenardo. All rights reserved. The programs, synthetic files, results and figures are made available so that the results of the thesis can be checked; please ask before reusing them elsewhere.
+
+The repository also contains material by others, which keeps its own terms:
+
+- **German Credit data** (`data/`, and the synthetic files and results derived from them): Hofmann, H. (1994), *Statlog (German credit data)*, UCI Machine Learning Repository, https://doi.org/10.24432/C5NC77, licensed under CC BY 4.0.
+- **dpmm** (`programs/3_dpmm/dpmm_patched.zip`): https://github.com/sassoftware/dpmm, Apache License 2.0. The archive contains the original licence; the only change is described in `programs/3_dpmm/README.md`.
+- **SDG – Audit Synthetic Data Utility** (the code of the custom step inside `programs/4_evaluation/audit_step_check.sas`): https://github.com/sassoftware/sas-studio-custom-steps, Apache License 2.0, included unchanged.
+- **Wine data** (`data/wine/`): taken from the dpmm repository.
