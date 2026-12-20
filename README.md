@@ -4,7 +4,7 @@ This repository goes with the MSc thesis *Evaluating privacy-preserving syntheti
 
 The thesis compares the ways of producing synthetic copies of a small credit table that a bank using SAS has at hand: SMOTE and PROC TABULARGAN in SAS Data and AI Studio, the generators of SAS Data Maker (PrivBayes, MST, Private Evolution, SMOTE), and, as a reference, the open-source library dpmm. Each synthetic table is measured in three ways: how closely it resembles the real data, how well a scorecard trained on it ranks real borrowers, and how much it reveals about the people in the training data.
 
-Every result in Chapter 4 of the thesis comes from a SAS run. The repository holds the programs, the real and synthetic files and the result files, so that each table and figure can be traced back to the program that produced it. Appendix A of the thesis lists the programs; the table below adds where each one lives here.
+Every result in Chapter 4 of the thesis comes from a run in SAS Data and AI Studio or SAS Data Maker. Part of the code is Python executed inside SAS through PROC PYTHON: dpmm, the attacks and the bootstrap. Two steps were done outside SAS, in Python: the split of the German Credit data into training and test sets and the fifteen reduced sets of the low default setting, prepared once before the experiment, and the drawing of the figures from the result files. The repository holds the programs, the real and synthetic files and the result files, so that each table and figure can be traced back to the program that produced it. Appendix A of the thesis lists the programs; the table below adds where each one lives here.
 
 ## Environment
 
