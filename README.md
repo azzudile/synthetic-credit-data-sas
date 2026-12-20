@@ -82,13 +82,10 @@ The scripts in `figures/scripts` are run from the root of the repository with Py
 - **Home equity data (HMEQ).** Read by `hmeq_smote_scale.sas` from `SASHELP.HOMEEQUITY`, which ships with SAS Viya; not copied here.
 - **Wine data.** The three files in `data/wine` come from the dpmm repository (https://github.com/sassoftware/dpmm), where they are used in the examples.
 
-## Files not yet in the repository
+## Notes on two result files
 
-These outputs were produced on the SAS server and still have to be added:
-
-- `synthetic/full/dpmm_mst_eps*_seed1_rep2.csv` and `_rep3.csv` (8 files, from `dpmm_mst_repeat.sas`);
-- `synthetic/full/dpmm_privbayes_eps1000_deg3_seed1.csv`, `_eps1000_deg4_`, `_eps10000_deg3_`, `_eps10000_deg4_` (4 files, from `dpmm_privbayes_high_eps.sas`);
-- `results/low_default_results_firth.csv` and `results/low_default_firth_summary.csv` (from `ld_firth_check.sas`).
+- `results/wine_privbayes_check.csv` is the run used in Section 4.5.5 (degrees 1 to 3). `results/wine_privbayes_check_with_degree4.csv` comes from an earlier run of the same program, with the same seed, that also trained degree 4; it finished after the other and is kept because Section 4.5.5 quotes it.
+- `results/low_default_results_firth.csv` (from `ld_firth_check.sas`) is superseded by the outputs of `ld_bootstrap_check.sas`, which repeats the same fits with up to 500 iterations.
 
 ## Licence
 
