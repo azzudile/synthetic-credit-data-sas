@@ -21,3 +21,5 @@ config/paths_local.sas
 
 # progress files written while long programs run
 results/*_progress.txt
+
+__pycache__/
