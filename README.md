@@ -82,7 +82,13 @@ The scripts in `figures/scripts` are run from the root of the repository with Py
 - **Home equity data (HMEQ).** Read by `hmeq_smote_scale.sas` from `SASHELP.HOMEEQUITY`, which ships with SAS Viya; not copied here.
 - **Wine data.** The three files in `data/wine` come from the dpmm repository (https://github.com/sassoftware/dpmm), where they are used in the examples.
 
-## Notes on two result files
+## Independent check in Python
+
+`checks/recompute.py` and `checks/relations_check.py` recompute, from the synthetic files alone, the measures that `evaluate_synthetic_data.sas` writes to `results_by_run.csv` and `relations_by_run.csv`. Run from the `checks` folder with Python 3, pandas and numpy. Every fidelity and relation measure, the share of defaulters and the exact copies agree with the SAS output to the fifth decimal for every file. The AUC of the logistic regression agrees within 0.001 on 52 of 55 files; the three exceptions are a file with a redundant column, which SAS drops and the script does not, and two dpmm files where SAS warns of quasi-complete separation, so the estimates depend on where the iterations stop. The random forest, the DCR share and the membership inference attack are not recomputed, because they depend on the random seeds of CAS and of PROC SURVEYSELECT. `compare.csv` holds the comparison file by file.
+
+## Notes on the result files
+
+- `bank_results*.csv` and `fairness_*.csv` also contain measures for women and men, computed from `personal_status_sex` with the Statlog labels. The thesis does not use them, because with the corrected coding the sex of the applicant cannot be recovered (`data/README.md`).
 
 - `results/wine_privbayes_check.csv` is the run used in Section 4.5.5 (degrees 1 to 3). `results/wine_privbayes_check_with_degree4.csv` comes from an earlier run of the same program, with the same seed, that also trained degree 4; it finished after the other and is kept because Section 4.5.5 quotes it.
 - `results/low_default_results_firth.csv` (from `ld_firth_check.sas`) is superseded by the outputs of `ld_bootstrap_check.sas`, which repeats the same fits with up to 500 iterations.
