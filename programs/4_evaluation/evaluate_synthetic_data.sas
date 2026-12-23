@@ -649,6 +649,18 @@ proc delete data=work.results work.relations work.pairs; run;
 %mend;
 %dpmm_pb_runs;
 
+/* AIM of the open-source library dpmm (dpmm_aim.sas); missing files are skipped */
+%macro dpmm_aim_runs;
+  %local e s eps;
+  %do e = 1 %to 3;
+    %let eps = %scan(1 10 10000, &e, %str( ));
+    %do s = 1 %to 3;
+      %evaluate(file=dpmm_aim_eps&eps._seed&s..csv, method=dpmm_aim, eps=&eps, seed=&s);
+    %end;
+  %end;
+%mend;
+%dpmm_aim_runs;
+
 /*---------------------------------------------------------------------------
   5. Summary and export
 ---------------------------------------------------------------------------*/

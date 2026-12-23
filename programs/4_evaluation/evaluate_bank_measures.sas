@@ -568,6 +568,13 @@ quit;
       %bank(file=dpmm_privbayes_eps&eps._deg&d._seed1.csv, method=dpmm_privbayes_deg&d, eps=&eps, seed=1);
     %end;
   %end;
+  /* AIM of dpmm (dpmm_aim.sas) */
+  %do e = 1 %to 3;
+    %let eps = %scan(1 10 10000, &e, %str( ));
+    %do s = 1 %to 3;
+      %bank(file=dpmm_aim_eps&eps._seed&s..csv, method=dpmm_aim, eps=&eps, seed=&s);
+    %end;
+  %end;
 
   proc means data=work.bank_results noprint nway;
     class method epsilon;
